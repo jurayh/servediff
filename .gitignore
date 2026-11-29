@@ -1,0 +1,19 @@
+# Model files: never committed (676 MB / 491 MB, over GitHub's 100 MB limit).
+# The CLI downloads them from Hugging Face and verifies sha256.
+probe/models/
+models/
+*.gguf
+
+# llama.cpp source and build: never committed. Rebuild with scripts/setup_runner.sh.
+probe/llama.cpp-src/
+probe/bin/
+llama.cpp/
+llama.cpp-src/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log

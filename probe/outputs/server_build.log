@@ -1,0 +1,19 @@
+[  2%] Built target llama-common-base
+[  6%] Built target vendor-hash
+[  6%] Built target cpp-httplib
+[ 11%] Built target ggml-base
+[ 11%] Provisioning UI assets
+-- UI: HF stamp matches 'ggml-org/llama-ui|b1', skipping HF fetch
+[ 22%] Built target ggml-cpu
+-- UI: assets unchanged, skipping embedding
+[ 22%] Built target llama-ui-assets
+[ 25%] Built target ggml
+[ 27%] Built target llama-ui
+[ 52%] Built target llama
+[ 56%] Built target mtmd
+[ 88%] Built target llama-common
+[ 95%] Built target server-context
+[100%] Built target llama-server-impl
+[100%] Building CXX object tools/server/CMakeFiles/llama-server.dir/main.cpp.o
+[100%] Linking CXX executable ../../bin/llama-server
+[100%] Built target llama-server

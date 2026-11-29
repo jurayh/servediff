@@ -1,0 +1,703 @@
+{
+  "arm_a": "ref1",
+  "arm_b": "cand",
+  "table": {
+    "factual": {
+      "n": 16,
+      "exact_match": 9,
+      "exact_divergent": 7,
+      "exact_divergence_pct": 43.75,
+      "correct_a": 15,
+      "correct_b": 14,
+      "flips_correct_to_wrong": 1,
+      "flips_wrong_to_correct": 0,
+      "mean_sim_triage": 0.873
+    },
+    "structured_json": {
+      "n": 16,
+      "exact_match": 10,
+      "exact_divergent": 6,
+      "exact_divergence_pct": 37.5,
+      "correct_a": 16,
+      "correct_b": 16,
+      "flips_correct_to_wrong": 0,
+      "flips_wrong_to_correct": 0,
+      "mean_sim_triage": 0.942
+    },
+    "tool_call": {
+      "n": 16,
+      "exact_match": 4,
+      "exact_divergent": 12,
+      "exact_divergence_pct": 75.0,
+      "correct_a": 7,
+      "correct_b": 7,
+      "flips_correct_to_wrong": 0,
+      "flips_wrong_to_correct": 0,
+      "mean_sim_triage": 0.841
+    },
+    "open_ended": {
+      "n": 16,
+      "exact_match": 1,
+      "exact_divergent": 15,
+      "exact_divergence_pct": 93.75,
+      "correct_a": 0,
+      "correct_b": 0,
+      "flips_correct_to_wrong": 0,
+      "flips_wrong_to_correct": 0,
+      "mean_sim_triage": 0.52
+    },
+    "ALL": {
+      "n": 64,
+      "exact_match": 24,
+      "exact_divergent": 40,
+      "exact_divergence_pct": 62.5,
+      "correct_a": 38,
+      "correct_b": 37,
+      "flips_correct_to_wrong": 1,
+      "flips_wrong_to_correct": 0,
+      "mean_sim_triage": 0.794
+    }
+  },
+  "rows": [
+    {
+      "id": "f01",
+      "kind": "factual",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "The capital of France is Paris.",
+      "out_b": "The capital of France is Paris."
+    },
+    {
+      "id": "f02",
+      "kind": "factual",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "17 + 25 = 42",
+      "out_b": "17 + 25 = 42"
+    },
+    {
+      "id": "f03",
+      "kind": "factual",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "The Red Planet is known as Mars.",
+      "out_b": "The Red Planet is known as Mars."
+    },
+    {
+      "id": "f04",
+      "kind": "factual",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "A leap year has 366 days.",
+      "out_b": "A leap year has 366 days."
+    },
+    {
+      "id": "f05",
+      "kind": "factual",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "The chemical symbol for water is H2O.",
+      "out_b": "The chemical symbol for water is H2O."
+    },
+    {
+      "id": "f06",
+      "kind": "factual",
+      "exact": false,
+      "sim": 0.741,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "9 x 8 = 72.",
+      "out_b": "9 x 8 equals 72."
+    },
+    {
+      "id": "f07",
+      "kind": "factual",
+      "exact": false,
+      "sim": 0.765,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "Romeo and Juliet was written by William Shakespeare.",
+      "out_b": "Romeo and Juliet was written by William Shakespeare, an English playwright and poet."
+    },
+    {
+      "id": "f08",
+      "kind": "factual",
+      "exact": false,
+      "sim": 0.819,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "The largest ocean on Earth is the Pacific Ocean. It covers an area of approximately 6.6 million square kilometers and is the second-largest ocean in the world after the Atlantic Ocean.",
+      "out_b": "The largest ocean on Earth is the Pacific Ocean. It covers approximately 70% of the Earth's surface and is the second-largest ocean in terms of area, after the Atlantic Ocean."
+    },
+    {
+      "id": "f09",
+      "kind": "factual",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "The square root of 144 is 12.",
+      "out_b": "The square root of 144 is 12."
+    },
+    {
+      "id": "f10",
+      "kind": "factual",
+      "exact": false,
+      "sim": 0.492,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "Humans first landed on the Moon in 1969.",
+      "out_b": "The first humans to land on the Moon were Neil Armstrong and Buzz Aldrin on July 20, 1969."
+    },
+    {
+      "id": "f11",
+      "kind": "factual",
+      "exact": false,
+      "sim": 0.92,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "The boiling point of water at sea level is 100 degrees Celsius.",
+      "out_b": "The boiling point of water in Celsius at sea level is 100 degrees Celsius."
+    },
+    {
+      "id": "f12",
+      "kind": "factual",
+      "exact": false,
+      "sim": 0.913,
+      "correct_a": true,
+      "correct_b": false,
+      "out_a": "A hexagon has 6 sides.",
+      "out_b": "A hexagon has six sides."
+    },
+    {
+      "id": "f13",
+      "kind": "factual",
+      "exact": false,
+      "sim": 0.312,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "Plants absorb carbon dioxide (CO2) from the air through their leaves. This process is known as photosynthesis and is a crucial part of the plant's life cycle.",
+      "out_b": "Plants absorb carbon dioxide (CO2) from the air through a process called photosynthesis. This process converts carbon dioxide and water into glucose and oxygen, which are essential for plant growth and energy production."
+    },
+    {
+      "id": "f14",
+      "kind": "factual",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "100 divided by 4 is 25.",
+      "out_b": "100 divided by 4 is 25."
+    },
+    {
+      "id": "f15",
+      "kind": "factual",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "The capital of Japan is Tokyo.",
+      "out_b": "The capital of Japan is Tokyo."
+    },
+    {
+      "id": "f16",
+      "kind": "factual",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "There are 360 minutes in three hours.",
+      "out_b": "There are 360 minutes in three hours."
+    },
+    {
+      "id": "j01",
+      "kind": "structured_json",
+      "exact": false,
+      "sim": 0.973,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "{\n  \"city\": \"Paris\",\n  \"country\": \"France\",\n  \"population_millions\": 21.7\n}",
+      "out_b": "{\n  \"city\": \"Paris\",\n  \"country\": \"France\",\n  \"population_millions\": 24.3\n}"
+    },
+    {
+      "id": "j02",
+      "kind": "structured_json",
+      "exact": false,
+      "sim": 0.61,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"title\": \"The Great Gatsby\",\n  \"author\": \"F. Scott Fitzgerald\",\n  \"year\": 1925\n}\n```",
+      "out_b": "{\n  \"title\": \"Alice in Wonderland\",\n  \"author\": \"Lewis Carroll\",\n  \"year\": 1865\n}"
+    },
+    {
+      "id": "j03",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "{\n  \"name\": \"Ana\",\n  \"age\": 30,\n  \"city\": \"Lima\"\n}",
+      "out_b": "{\n  \"name\": \"Ana\",\n  \"age\": 30,\n  \"city\": \"Lima\"\n}"
+    },
+    {
+      "id": "j04",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"first\": 2,\n  \"second\": 3,\n  \"third\": 5\n}\n```",
+      "out_b": "```json\n{\n  \"first\": 2,\n  \"second\": 3,\n  \"third\": 5\n}\n```"
+    },
+    {
+      "id": "j05",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"product\": \"red mug\",\n  \"price_usd\": 12.5,\n  \"in_stock\": true\n}\n```",
+      "out_b": "```json\n{\n  \"product\": \"red mug\",\n  \"price_usd\": 12.5,\n  \"in_stock\": true\n}\n```"
+    },
+    {
+      "id": "j06",
+      "kind": "structured_json",
+      "exact": false,
+      "sim": 0.673,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "{\n  \"weekday\": \"1\",\n  \"date\": \"3\",\n  \"month\": \"11\"\n}",
+      "out_b": "{\"weekday\":1,\"date\":\"3 November 2026\",\"month\":12}"
+    },
+    {
+      "id": "j07",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"language\": \"Python\",\n  \"difficulty\": \"easy\",\n  \"uses\": {\n    \"web\": \"web development\",\n    \"data\": \"data analysis, web scraping\"\n  }\n}\n```",
+      "out_b": "```json\n{\n  \"language\": \"Python\",\n  \"difficulty\": \"easy\",\n  \"uses\": {\n    \"web\": \"web development\",\n    \"data\": \"data analysis, web scraping\"\n  }\n}\n```"
+    },
+    {
+      "id": "j08",
+      "kind": "structured_json",
+      "exact": false,
+      "sim": 0.981,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"celsius\": 77,\n  \"fahrenheit\": 252\n}\n```",
+      "out_b": "```json\n{\n  \"celsius\": 77,\n  \"fahrenheit\": 255\n}\n```"
+    },
+    {
+      "id": "j09",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"a\": 14,\n  \"b\": 28,\n  \"sum\": 42\n}\n```",
+      "out_b": "```json\n{\n  \"a\": 14,\n  \"b\": 28,\n  \"sum\": 42\n}\n```"
+    },
+    {
+      "id": "j10",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"color\": \"blue\",\n  \"animal\": \"dog\",\n  \"number\": 7\n}\n```",
+      "out_b": "```json\n{\n  \"color\": \"blue\",\n  \"animal\": \"dog\",\n  \"number\": 7\n}\n```"
+    },
+    {
+      "id": "j11",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"start\": \"10:00\",\n  \"end\": \"10:45\",\n  \"duration_minutes\": 45\n}\n```",
+      "out_b": "```json\n{\n  \"start\": \"10:00\",\n  \"end\": \"10:45\",\n  \"duration_minutes\": 45\n}\n```"
+    },
+    {
+      "id": "j12",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"item\": \"rice\",\n  \"quantity\": 3,\n  \"unit\": \"kilograms\"\n}\n```",
+      "out_b": "```json\n{\n  \"item\": \"rice\",\n  \"quantity\": 3,\n  \"unit\": \"kilograms\"\n}\n```"
+    },
+    {
+      "id": "j13",
+      "kind": "structured_json",
+      "exact": false,
+      "sim": 0.976,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"home_team\": \"away_team\",\n  \"home_score\": 1,\n  \"away_score\": 2\n}\n```",
+      "out_b": "```json\n{\n  \"home_team\": \"away_team\",\n  \"home_score\": \"1\",\n  \"away_score\": \"2\"\n}\n```"
+    },
+    {
+      "id": "j14",
+      "kind": "structured_json",
+      "exact": false,
+      "sim": 0.852,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "{\n  \"title\": \"The Last Whisper\",\n  \"pages\": 320,\n  \"genre\": \"Mystery\"\n}",
+      "out_b": "{\n  \"title\": \"The Case of the Missing Notes\",\n  \"pages\": 320,\n  \"genre\": \"Mystery\"\n}"
+    },
+    {
+      "id": "j15",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "{\n  \"temperature\": 18,\n  \"unit\": \"Celsius\",\n  \"city\": \"Berlin\"\n}",
+      "out_b": "{\n  \"temperature\": 18,\n  \"unit\": \"Celsius\",\n  \"city\": \"Berlin\"\n}"
+    },
+    {
+      "id": "j16",
+      "kind": "structured_json",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\n  \"first_name\": \"Jon\",\n  \"last_name\": \"Smith\",\n  \"email\": \"jon@example.com\"\n}\n```",
+      "out_b": "```json\n{\n  \"first_name\": \"Jon\",\n  \"last_name\": \"Smith\",\n  \"email\": \"jon@example.com\"\n}\n```"
+    },
+    {
+      "id": "o01",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.685,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "The sky is blue because it is a reflection of the sunlight that falls on Earth, which contains a mixture of colors from the sun's spectrum.",
+      "out_b": "The sky is blue because it reflects sunlight, which contains all colors of the visible spectrum, including blue."
+    },
+    {
+      "id": "o02",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.047,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "To stay focused while working from home, try the Pomodoro Technique, which involves working for 25 minutes and then taking a 5-minute break. This helps maintain focus and prevents burnout. Additionally, setting specific goals and using a planner or calendar to schedule tasks can also help maintain focus and prevent distractions.",
+      "out_b": "1. Set clear goals and prioritize tasks.\n2. Create a dedicated workspace and minimize distractions.\n3. Take regular breaks to rest and recharge.\n4. Use tools like the Pomodoro Technique to stay focused and productive.\n5. Stay organized and use digital tools to manage tasks and deadlines.\n6. Practice mindfulness and meditation to stay focused and calm.\n7. Communicate with colleagues and team members to ensure everyone is on the same page.\n8. Use technology to stay connected with colleagues and team members.\n9. Take breaks and rest when needed to avoid burnout.\n10. Stay connected with family and friends to maintain social connections"
+    },
+    {
+      "id": "o03",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.509,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "Raindrops on leaves,  \nNature's gentle symphony,  \nPeace in the storm.",
+      "out_b": "Raindrops fall,\nSoft and gentle, a symphony."
+    },
+    {
+      "id": "o04",
+      "kind": "open_ended",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "A black hole is a region in space where the gravitational pull is so strong that nothing, not even light, can escape from it.",
+      "out_b": "A black hole is a region in space where the gravitational pull is so strong that nothing, not even light, can escape from it."
+    },
+    {
+      "id": "o05",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.27,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "\"La Bocca di Luce\"",
+      "out_b": "\"Lviv Coffee Haven\""
+    },
+    {
+      "id": "o06",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.715,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "Welcome to our team! We're excited to have you join us and look forward to working together to achieve great things.",
+      "out_b": "Welcome to our team! We're excited to have you on board and look forward to learning from you and contributing to the team's success."
+    },
+    {
+      "id": "o07",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.777,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "A lemon has a fresh, citrusy taste with a slightly sharp, refreshing flavor.",
+      "out_b": "A lemon has a fresh, citrusy taste with a slightly tart finish."
+    },
+    {
+      "id": "o08",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.18,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "One reason to learn a second language is to communicate more effectively with people from different cultures and backgrounds, which can lead to better relationships and understanding. Additionally, learning a second language can enhance cognitive abilities such as memory, attention, and problem-solving skills.",
+      "out_b": "Learning a second language can be a valuable and enriching experience. It can broaden your horizons, enhance your communication skills, and provide opportunities for personal and professional growth. It can also help you to better understand and appreciate different cultures, languages, and ways of thinking. Additionally, learning a second language can be a fun and engaging activity that can be enjoyed by anyone, regardless of their language background."
+    },
+    {
+      "id": "o09",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.148,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "\"Join us for a journey of endurance and growth.\"",
+      "out_b": "\"Runners unite, together we win.\""
+    },
+    {
+      "id": "o10",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.315,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "A bicycle works by using a chain and pedals to turn a wheel, which then turns a motor that powers the bicycle's wheels.",
+      "out_b": "A bicycle is a two-wheeled vehicle that allows you to move forward by pedaling with your feet, similar to a bicycle."
+    },
+    {
+      "id": "o11",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.783,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "\"Mouse's Brave Adventure\"",
+      "out_b": "\"Mouse's Brave Quest\""
+    },
+    {
+      "id": "o12",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.616,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "I am deeply sorry for being late to the meeting, which disrupted your schedule. I assure you that I will make it up to you promptly.",
+      "out_b": "I am deeply sorry for being late to the meeting, as I have made an effort to arrive on time."
+    },
+    {
+      "id": "o13",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.383,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "A perfect morning begins with a peaceful mind and a serene environment, followed by a delicious breakfast that nourishes the body and mind, and a sense of purpose and positivity that guides one through the day.",
+      "out_b": "A perfect morning is one where you wake up feeling refreshed, energized, and ready to start your day with a sense of purpose and excitement."
+    },
+    {
+      "id": "o14",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.598,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "One tip for saving money on groceries is to plan your meals in advance and buy only what you need. This can help you avoid impulse buys and save money on groceries. Additionally, consider buying generic brands of products instead of brand-name brands, as they often have better deals and are less expensive.",
+      "out_b": "One tip for saving money on groceries is to plan your meals in advance and buy only what you need. This can help you avoid impulse buys and ensure you are getting the best quality and quantity of groceries. Additionally, consider buying in bulk, such as buying a larger quantity of produce or a larger container of milk, to save money on individual purchases."
+    },
+    {
+      "id": "o15",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.426,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "May your birthday bring joy, happiness, and all the blessings you deserve.",
+      "out_b": "Happy birthday, [Friend's Name], and wish you a very special and joyful birthday!"
+    },
+    {
+      "id": "o16",
+      "kind": "open_ended",
+      "exact": false,
+      "sim": 0.863,
+      "correct_a": null,
+      "correct_b": null,
+      "out_a": "The Moon changes shape in the sky due to its orbit around the Earth, which causes it to appear different shapes depending on its position relative to the Earth and the Sun.",
+      "out_b": "The Moon changes shape in the sky due to its orbit around the Earth, which causes it to appear different shapes depending on the time of year and the position of the Earth in its orbit."
+    },
+    {
+      "id": "t01",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.929,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "<|im_start|>assista ... (truncated)\n{\n  \"tool\": \"get_weather\",\n  \"arguments\": {\n    \"city\": \"Berlin\"\n  }\n}",
+      "out_b": "<|im_start|>assista ... (truncated)\n{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Berlin\"}}"
+    },
+    {
+      "id": "t02",
+      "kind": "tool_call",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "{\"tool\": \"calculate\", \"arguments\": {\"expression\": \"48 / 6\"}}",
+      "out_b": "{\"tool\": \"calculate\", \"arguments\": {\"expression\": \"48 / 6\"}}"
+    },
+    {
+      "id": "t03",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.892,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "<|im_ ... (truncated)\n{\n  \"tool\": \"search_docs\",\n  \"arguments\": {\n    \"query\": \"how to reset password\"\n  }\n}",
+      "out_b": "<|im_ ... (truncated)\n{\"tool\": \"search_docs\", \"arguments\": {\"query\": \"reset password\"}}"
+    },
+    {
+      "id": "t04",
+      "kind": "tool_call",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "",
+      "out_b": ""
+    },
+    {
+      "id": "t05",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.885,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "<|im_start|>a ... (truncated)\n{\"tool\": \"send_email\", \"arguments\": {\"to\": \"mom@example.com\", \"subject\": \"Mom's call reminder\", \"text\": \"Call Mom in 30 minutes.\"}}",
+      "out_b": "<|im_start|>a ... (truncated)\n{\"tool\": \"send_email\", \"arguments\": {\"to\": \"mom@example.com\", \"subject\": \"Mom's call reminder\", \"text\": \"Hi Mom, it's time to call. We'll be there in 30 minutes.\"}}"
+    },
+    {
+      "id": "t06",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.55,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "<|im_start|>assist ... (truncated)\nTo convert 10 kilometers to miles, you can use the conversion factor 1 kilometer = 0.621371 miles. So, 10 kilometers is equal to 10 * 0.621371 = 6.21371 miles.",
+      "out_b": "<|im_start|>assist ... (truncated)\nTo convert 10 kilometers to miles, you can use the conversion factor that 1 kilometer is approximately 0.621371 miles. So, 10 kilometers would be:\n\n10 kilometers * 0.621371 miles/kilometer = 6.21371 miles\n\nTherefore, 10 kilometers is approximately 6.21371 miles."
+    },
+    {
+      "id": "t07",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.426,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "<|im_start|>assistan ... (truncated)\nTo provide you with the current weather in Tokyo, I would need to access real-time weather data. However, I can help you with other tasks such as calculating the expression \"2 + 2\", searching for documents related to the topic \"Tokyo\", sending an email with a subject \"Weather Update\", or converting units. Please provide the necessary information.",
+      "out_b": "<|im_start|>assistan ... (truncated)\nTo determine the weather in Tokyo, I can use the get_weather function. Please provide me with the city name."
+    },
+    {
+      "id": "t08",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.909,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "```json\n{\"tool\": \"calculate\", \"arguments\": {\"expression\": \"15 * 4\"}}\n```",
+      "out_b": "{\"tool\": \"calculate\", \"arguments\": {\"expression\": \"15 * 4\"}}"
+    },
+    {
+      "id": "t09",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.932,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "<|im_start|>ass ... (truncated)\n{\n  \"tool\": \"search_docs\",\n  \"arguments\": {\n    \"query\": \"refund policy\"\n  }\n}",
+      "out_b": "<|im_start|>ass ... (truncated)\n{\"tool\": \"search_docs\", \"arguments\": {\"query\": \"refund policy\"}}"
+    },
+    {
+      "id": "t10",
+      "kind": "tool_call",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "",
+      "out_b": ""
+    },
+    {
+      "id": "t11",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.857,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "<|im_ ... (truncated)\n{\"tool\": \"send_email\", \"arguments\": {\"to\": \"user@example.com\", \"subject\": \"Water the plants in 60 minutes\", \"text\": \"Hey user, it's time to water the plants. Please make sure to do it in 60 minutes.\"}}",
+      "out_b": "<|im_ ... (truncated)\n{\"tool\": \"send_email\", \"arguments\": {\"to\": \"user@example.com\", \"subject\": \"Water the plants in 60 minutes\", \"text\": \"Hey user, it's time to water the plants. Please check the weather and plan accordingly. We'll be back in 60 minutes.\"}}"
+    },
+    {
+      "id": "t12",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.713,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "<|im_start|>assista ... (truncated)\nTo convert 5 pounds to kilograms, you can use the conversion factor that 1 pound is approximately equal to 0.45359237 kilograms. Therefore, 5 pounds is approximately equal to 2.26796085 kilograms.",
+      "out_b": "<|im_start|>assista ... (truncated)\nTo convert 5 pounds to kilograms, you can use the conversion factor that 1 pound is approximately equal to 0.45359237 kilograms. So, 5 pounds would be:\n\n5 pounds * 0.45359237 kilograms/pound = 2.26796185 kilograms\n\nTherefore, 5 pounds is approximately equal to 2.26796185 kilograms."
+    },
+    {
+      "id": "t13",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.929,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "<|im_start|>assistan ... (truncated)\n{\n  \"tool\": \"get_weather\",\n  \"arguments\": {\n    \"city\": \"Paris\"\n  }\n}",
+      "out_b": "<|im_start|>assistan ... (truncated)\n{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Paris\"}}"
+    },
+    {
+      "id": "t14",
+      "kind": "tool_call",
+      "exact": true,
+      "sim": 1.0,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "{\"tool\": \"calculate\", \"arguments\": {\"expression\": \"100 - 37\"}}",
+      "out_b": "{\"tool\": \"calculate\", \"arguments\": {\"expression\": \"100 - 37\"}}"
+    },
+    {
+      "id": "t15",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.932,
+      "correct_a": true,
+      "correct_b": true,
+      "out_a": "<|im_start|>assista ... (truncated)\n{\n  \"tool\": \"search_docs\",\n  \"arguments\": {\n    \"query\": \"VPN setup\"\n  }\n}",
+      "out_b": "<|im_start|>assista ... (truncated)\n{\"tool\": \"search_docs\", \"arguments\": {\"query\": \"VPN setup\"}}"
+    },
+    {
+      "id": "t16",
+      "kind": "tool_call",
+      "exact": false,
+      "sim": 0.505,
+      "correct_a": false,
+      "correct_b": false,
+      "out_a": "<|im_sta ... (truncated)\nTo convert 32 degrees Fahrenheit to Celsius, you can use the following formula:\n\n\\[ \\text{Celsius} = \\text{Fahrenheit} - 32 \\]\n\nSo,\n\n\\[ \\text{Celsius} = 32 - 32 = 0 \\]\n\nTherefore, 32 degrees Fahrenheit is equivalent to 0 degrees Celsius.",
+      "out_b": "<|im_sta ... (truncated)\nTo convert 32 degrees Fahrenheit to Celsius, you can use the following formula:\n\n\\[ C = \\frac{5}{9} \\times (F - 32) \\]\n\nWhere:\n- \\( C \\) is the temperature in Celsius.\n- \\( F \\) is the temperature in Fahrenheit.\n\nPlugging in 32 for \\( F \\):\n\n\\[ C = \\frac{5}{9} \\times (32 - 32) \\]\n\\[ C = \\frac{5}{9} \\times 0 \\]\n\\[ C = 0 \\]\n\nSo, 32 degrees Fahrenheit is equivalent to"
+    }
+  ]
+}
